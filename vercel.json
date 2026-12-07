@@ -89,6 +89,11 @@
       "source": "/accounts/meta_verified/",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/admin",
+      "destination": "https://vision.leadrai.com/site-admin/site-31cb8279c22e171c8a5b4c696064d905706f",
+      "permanent": false
     }
   ]
 }
