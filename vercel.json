@@ -1,0 +1,94 @@
+{
+  "redirects": [
+    {
+      "source": "/accounts/password/reset",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/accounts/password/reset/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/accounts/emailsignup",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/accounts/emailsignup/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/legal/privacy",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/legal/privacy/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/legal/privacy/health_privacy_policy",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/legal/privacy/health_privacy_policy/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/legal/terms",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/legal/terms/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/locations",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/explore/locations/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/popular",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/popular/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/web/lite",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/web/lite/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/accounts/meta_verified",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/accounts/meta_verified/",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
